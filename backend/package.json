@@ -1,0 +1,33 @@
+{
+  "name": "cs425-live-chat-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NestJS server: Socket.IO chat gateway + SSE statistics stream + MongoDB persistence",
+  "scripts": {
+    "start:dev": "nest start --watch",
+    "build": "nest build",
+    "start": "node dist/main.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.2.0",
+    "@nestjs/config": "^12.0.1",
+    "@nestjs/core": "^12.2.0",
+    "@nestjs/platform-express": "^12.2.0",
+    "@nestjs/platform-socket.io": "^12.6.0",
+    "@nestjs/websockets": "^12.6.0",
+    "mongoose": "^8.19.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^12.0.5",
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "socket.io-client": "^4.8.4",
+    "typescript": "^6.0.0"
+  }
+}
